@@ -1,4 +1,3 @@
-/* ================= SMOOTH SCROLL FOR NAVBAR ================= */
 
 const navLinks = document.querySelectorAll(".nav-links a");
 
